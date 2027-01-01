@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="9 6 46 52" role="img" aria-label="UniMeet">
+  <!-- Same logo without the background, for the purple header -->
+  <g fill="none" stroke-width="10" stroke-linecap="round">
+    <path d="M46 30v6a14 14 0 0 1-14 14" stroke="#d8b4fe"/>
+    <path d="M18 30v6a14 14 0 0 0 14 14" stroke="#fff"/>
+  </g>
+  <circle cx="18" cy="15" r="6" fill="#fff"/>
+  <circle cx="46" cy="15" r="6" fill="#d8b4fe"/>
+</svg>

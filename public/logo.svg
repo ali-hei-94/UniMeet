@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="UniMeet">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b21b6"/>
+      <stop offset="1" stop-color="#9333ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <!-- Two people who meet and make the letter U -->
+  <g fill="none" stroke-width="10" stroke-linecap="round">
+    <path d="M46 30v6a14 14 0 0 1-14 14" stroke="#d8b4fe"/>
+    <path d="M18 30v6a14 14 0 0 0 14 14" stroke="#fff"/>
+  </g>
+  <circle cx="18" cy="15" r="6" fill="#fff"/>
+  <circle cx="46" cy="15" r="6" fill="#d8b4fe"/>
+</svg>
