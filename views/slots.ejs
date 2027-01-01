@@ -1,0 +1,32 @@
+<%- include('partials/header') %>
+<h1 class="page-title">Meeting slots</h1>
+<% if (slots.length === 0) { %>
+  <p>There are no free slots now. Please look again later.</p>
+<% } else { %>
+  <div class="slot-list">
+    <% slots.forEach((slot) => { %>
+      <article class="slot">
+        <div>
+          <h2><%= slot.title %></h2>
+          <p><%= slot.time %></p>
+          <p>Room <%= slot.room %></p>
+        </div>
+        <div class="slot-side">
+          <% if (slot.seatsLeft > 0) { %>
+            <p><%= slot.seatsLeft %> of <%= slot.capacity %> seats left</p>
+            <% if (!user) { %>
+              <a class="btn btn-light" href="/login">Log in to book</a>
+            <% } else if (user.role === 'student') { %>
+              <form method="post" action="/slots/<%= slot.slot_id %>/book">
+                <button class="btn btn-main" type="submit">Book</button>
+              </form>
+            <% } %>
+          <% } else { %>
+            <p class="slot-full">Full</p>
+          <% } %>
+        </div>
+      </article>
+    <% }) %>
+  </div>
+<% } %>
+<%- include('partials/footer') %>

@@ -1,0 +1,48 @@
+<%- include('partials/header') %>
+<div class="home-frame">
+  <section class="hero">
+    <div>
+      <h1>Book a meeting with university staff online</h1>
+      <% if (user) { %>
+        <p class="form-message form-success">Hello <%= user.name %>, you are logged in.</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="/slots">See the meeting slots</a>
+        </div>
+      <% } else { %>
+        <p class="hero-text">No long lines and no lost emails. See when staff are free and book a time in a few clicks.</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="/register">Create an account</a>
+          <a class="btn btn-light" href="/login">Log in</a>
+        </div>
+      <% } %>
+    </div>
+
+    <div class="sample-slot">
+      <p class="sample-label">Example of a meeting slot</p>
+      <h2>Project advice</h2>
+      <dl>
+        <div><dt>Date</dt><dd>Monday, 11 January</dd></div>
+        <div><dt>Time</dt><dd>10:00</dd></div>
+        <div><dt>Room</dt><dd>B-204</dd></div>
+        <div><dt>Seats</dt><dd>2 of 5 left</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="home-details">
+    <section>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Staff add free times</strong>With a date, a time, a room and seats.</li>
+        <li><strong>Students book a slot</strong>And see it in My appointments.</li>
+        <li><strong>The server checks</strong>No full slots and no double booking.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>About the project</h2>
+      <p>A SOFE514 term project by Alireza Heidary and Naveed Hasan Khan. Made with Node.js, Express, EJS and SQLite.</p>
+    </section>
+  </div>
+</div>
+<%- include('partials/footer') %>
